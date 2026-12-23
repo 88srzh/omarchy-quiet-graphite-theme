@@ -20,7 +20,7 @@ theme[selected_fg]="#d98fa8"
 theme[inactive_fg]="#828b8f"
 
 # Color of text appearing on top of graphs, i.e uptime and current network graph scaling
-theme[graph_text]="#d2b4b8"
+theme[graph_text]="#d98fa8"
 
 # Background color of the percentage meters
 theme[meter_bg]="#2c363d"
@@ -37,15 +37,15 @@ theme[proc_box]="#c7a46b"
 # Box divider line and small boxes line color
 theme[div_line]="#828b8f"
 
-# Temperature graph color (Soft amber -> Muted amber -> Deep amber)
-theme[temp_start]="#d2b47f"
-theme[temp_mid]="#c7a46b"
-theme[temp_end]="#b89668"
+# Temperature graph color (Terminal green -> Orange -> Red)
+theme[temp_start]="#94be78"
+theme[temp_mid]="#de9468"
+theme[temp_end]="#dc8782"
 
-# CPU graph colors (Dusty rose -> Warm sand -> Soft lilac)
-theme[cpu_start]="#d2b4b8"
-theme[cpu_mid]="#d7c2ad"
-theme[cpu_end]="#c3b4ce"
+# CPU graph colors (Terminal green -> Orange -> Red)
+theme[cpu_start]="#94be78"
+theme[cpu_mid]="#de9468"
+theme[cpu_end]="#dc8782"
 
 # Mem/Disk free meter
 theme[free_start]="#d2b47f"
@@ -67,15 +67,15 @@ theme[used_start]="#d2b47f"
 theme[used_mid]="#c7a46b"
 theme[used_end]="#b89668"
 
-# Download graph colors (Dusty rose -> Warm sand -> Soft lilac)
-theme[download_start]="#d2b4b8"
-theme[download_mid]="#d7c2ad"
-theme[download_end]="#c3b4ce"
+# Download graph colors (Terminal green -> Orange -> Red)
+theme[download_start]="#94be78"
+theme[download_mid]="#de9468"
+theme[download_end]="#dc8782"
 
-# Upload graph colors (Dusty rose -> Warm sand -> Soft lilac)
-theme[upload_start]="#d2b4b8"
-theme[upload_mid]="#d7c2ad"
-theme[upload_end]="#c3b4ce"
+# Upload graph colors (Terminal green -> Orange -> Red)
+theme[upload_start]="#94be78"
+theme[upload_mid]="#de9468"
+theme[upload_end]="#dc8782"
 
 # Process box color gradient for threads, mem and cpu usage
 theme[process_start]="#d2b47f"
