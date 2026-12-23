@@ -18,7 +18,7 @@ Astigmatism often makes bright text bloom, halo, or double — especially satura
 | `background` | `#0d0f10` | — |
 | `foreground` | `#cbc8c0` | 11.5:1 |
 | `accent` | `#91b8c9` | 9.1:1 |
-| ANSI colors (`red`–`brown`) | muted pastels | 6.2–9.6:1 |
+| ANSI colors (`red`–`brown`) | muted pastels | 6.2–9.1:1 |
 
 All colors are defined in `colors.toml`; Omarchy generates terminal, shell, Neovim, btop, browser, and desktop colors from it.
 
