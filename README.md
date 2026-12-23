@@ -10,17 +10,17 @@ Astigmatism often makes bright text bloom, halo, or double — especially satura
 
 - **Near-black graphite background, not pure `#000000`.** `background` is `#0d0f10`. On OLED panels it looks like deep black while keeping pixels from switching fully on and off, which reduces motion smearing and trailing around text. Subtle background steps (`#060707` darker, `#090a0b` dark, `#1a1d1f` lighter surfaces) keep panels distinguishable without bright borders.
 - **Warm off-white body text instead of pure white.** `foreground` is `#cbc8c0` at **11.5:1** contrast against the background — crisp and legible, without the harsh glare of `#ffffff` on black that increases halation.
-- **Varied, muted accents.** Dusty sky-blue accent `#91b8c9` (**9.1:1**) for window borders and highlights, with clearly separated terminal hues: coral, amber, apricot, sage, turquoise, periwinkle, and orchid. The palette is more colorful while retaining softened tones instead of saturated electric blue and violet.
+- **Varied, muted accents.** Dusty rose accent `#d98fa8` (**7.7:1**) for window borders and highlights, with clearly separated terminal hues: coral, amber, apricot, sage, turquoise, periwinkle, and orchid. The palette is more colorful while retaining softened tones instead of saturated electric blue and violet.
 - **No neon bright variants.** The `bright_*` terminal colors are only slightly lighter pastels, not fluorescent greens or yellows, so git output, prompts, and warnings stay calm.
 
 | Key | Value | Contrast on `#0d0f10` |
 | --- | --- | --- |
 | `background` | `#0d0f10` | — |
 | `foreground` | `#cbc8c0` | 11.5:1 |
-| `accent` | `#91b8c9` | 9.1:1 |
+| `accent` | `#d98fa8` | 7.7:1 |
 | ANSI colors (`red`–`brown`) | muted pastels | 6.2–9.1:1 |
 
-All colors are defined in `colors.toml`; Omarchy generates terminal, shell, Neovim, btop, browser, and desktop colors from it.
+The base palette is defined in `colors.toml`; Omarchy generates terminal, shell, Neovim, browser, and desktop colors from it, while btop uses the included `btop.theme`.
 
 ## Install
 
