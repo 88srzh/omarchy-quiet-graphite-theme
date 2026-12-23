@@ -32,15 +32,13 @@ Or open **Super + Space → Install → Style → Theme** and paste the reposito
 
 ## Wallpapers
 
-The four bundled backgrounds are dark, low-clutter abstract waves and a single moon — all released under **CC0 1.0** (public domain dedication), free to use, modify, and redistribute. Sources from StockSnap (all StockSnap photos are [CC0](https://stocksnap.io/license)), license verified on each source page:
+The two bundled backgrounds pair soft dawn clouds with rose-lit mountains. Sources and creators from Wallhaven are listed below:
 
-| File | Author | Source | License | Notes |
-| --- | --- | --- | --- | --- |
-| `1-silk-waves.jpg` | HD Wallpapers | [StockSnap](https://stocksnap.io/photo/abstract-waves-VY9XAHGT90) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Original photo |
-| `2-crescent-moon.jpg` | Stephen Rahn | [StockSnap](https://stocksnap.io/photo/moon-night-UDK98JMUAI) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Original photo |
-| `3-silk-ribbon.jpg` | HD Wallpapers | [StockSnap](https://stocksnap.io/photo/abstract-wavy-UOTSJVB9HM) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Converted to grayscale and darkened |
-| `4-dark-folds.jpg` | Altered Reality | [StockSnap](https://stocksnap.io/photo/abstract-swirl-H9LW4LDBK2) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Converted to grayscale and highlights softened |
+| File | Creator | Source | Notes |
+| --- | --- | --- | --- |
+| `1-dawn-sky.jpg` | cloudclouded | [Wallhaven](https://wallhaven.cc/w/396r63) | Resized |
+| `2-rose-mountains.jpg` | thedrexter | [Wallhaven](https://wallhaven.cc/w/6l5g6w) | Resized and slightly darkened |
 
 ## License
 
-The theme palette and configuration files are released under the MIT license (see `LICENSE`). The wallpapers are public domain under CC0 1.0 as noted above.
+The theme palette and configuration files are released under the MIT license (see `LICENSE`). Third-party wallpapers are not covered by that MIT license; rights and attribution belong to their respective creators, with source links above.
