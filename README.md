@@ -20,7 +20,13 @@ Astigmatism often makes bright text bloom, halo, or double — especially satura
 | `accent` | `#d98fa8` | 7.7:1 |
 | ANSI colors (`red`–`brown`) | muted pastels | 6.2–9.1:1 |
 
-The base palette is defined in `colors.toml`; Omarchy generates terminal, shell, Neovim, browser, and desktop colors from it, while btop uses the included `btop.theme`.
+The base palette is defined in `colors.toml`; Omarchy generates terminal, shell, Neovim, browser, and desktop colors from it, while btop and Obsidian use the included `btop.theme` and `obsidian.css`.
+
+### Obsidian
+
+`obsidian.css` overrides Omarchy's default Obsidian stylesheet with graphite form fields, dropdowns, buttons, softer borders, and readable accent buttons. Note that marketplace installs (`omarchy theme install quiet-graphite`) currently fetch only `colors.toml`, backgrounds, `preview.png`, `README.md`, and `LICENSE`; to use `obsidian.css` directly, install from the repository URL or copy `obsidian.css` over `<vault>/.obsidian/themes/Omarchy/theme.css`.
+
+In Obsidian's **Settings → Appearance**, set **Base color scheme** to **Dark** (stored in `.obsidian/appearance.json` as `"theme": "obsidian"`, not `"dark"`). With a light base scheme, Obsidian leaves native dropdowns and buttons on light-mode variables.
 
 ## Install
 

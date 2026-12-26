@@ -1,0 +1,120 @@
+/* Omarchy Theme for Obsidian — Quiet Graphite */
+
+.theme-dark, .theme-light {
+  color-scheme: dark;
+
+  /* Core colors */
+  --background-primary: #0d0f10;
+  --background-primary-alt: #0d0f10;
+  --background-secondary: #0d0f10;
+  --background-secondary-alt: #0d0f10;
+  --text-normal: #cbc8c0;
+
+  /* Form fields, dropdowns and buttons */
+  --background-modifier-form-field: #1a1d1f;
+  --background-modifier-form-field-hover: #23282b;
+  --background-modifier-form-field-highlighted: #1a1d1f;
+  --input-text-bg-color: #1a1d1f;
+  --interactive-normal: #1a1d1f;
+  --interactive-hover: #252b2e;
+  --dropdown-background: #1a1d1f;
+  --dropdown-background-hover: #252b2e;
+  --background-modifier-hover: rgba(203, 200, 192, 0.06);
+  --background-modifier-active-hover: rgba(203, 200, 192, 0.1);
+
+  /* Selection colors */
+  --text-selection: #2c363d;
+
+  /* Border colors */
+  --background-modifier-border: #2c363d;
+  --background-modifier-border-hover: #3e4c54;
+
+  /* Semantic heading colors */
+  --text-title-h1: #dc8782;
+  --text-title-h2: #94be78;
+  --text-title-h3: #d7ad55;
+  --text-title-h4: #8aa7dc;
+  --text-title-h5: #c18ec6;
+  --text-title-h6: #c18ec6;
+
+  /* Links and accents */
+  --text-link: #8aa7dc;
+  --text-accent: #d98fa8;
+  --text-accent-hover: #d98fa8;
+  --interactive-accent: #d98fa8;
+  --interactive-accent-hover: #d98fa8;
+  --text-on-accent: #0d0f10;
+
+  /* Muted text */
+  --text-muted: color-mix(in srgb, #cbc8c0 70%, transparent);
+  --text-faint: color-mix(in srgb, #cbc8c0 55%, transparent);
+
+  /* Code */
+  --code-normal: #67bab0;
+
+  /* Errors and success */
+  --text-error: #dc8782;
+  --text-error-hover: #dc8782;
+  --text-success: #94be78;
+
+  /* Tags */
+  --tag-color: #67bab0;
+  --tag-background: #2c363d;
+
+  /* Graph */
+  --graph-line: #2c363d;
+  --graph-node: #d98fa8;
+  --graph-node-focused: #8aa7dc;
+  --graph-node-tag: #67bab0;
+  --graph-node-attachment: #94be78;
+}
+
+/* Dropdown chevron stays light even if Obsidian falls back to theme-light */
+.dropdown {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23cbc8c0' opacity='0.8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' %3E%3Cpath d='m7 15 5 5 5-5'/%3E%3Cpath d='m7 9 5-5 5 5'/%3E%3C/svg%3E");
+}
+
+/* Headers */
+.cm-header-1, .markdown-rendered h1 { color: var(--text-title-h1); }
+.cm-header-2, .markdown-rendered h2 { color: var(--text-title-h2); }
+.cm-header-3, .markdown-rendered h3 { color: var(--text-title-h3); }
+.cm-header-4, .markdown-rendered h4 { color: var(--text-title-h4); }
+.cm-header-5, .markdown-rendered h5 { color: var(--text-title-h5); }
+.cm-header-6, .markdown-rendered h6 { color: var(--text-title-h6); }
+
+/* Code blocks */
+.markdown-rendered code {
+  color: #67bab0;
+}
+
+/* Syntax highlighting */
+.cm-s-obsidian span.cm-keyword { color: #dc8782; }
+.cm-s-obsidian span.cm-string { color: #94be78; }
+.cm-s-obsidian span.cm-number { color: #d7ad55; }
+.cm-s-obsidian span.cm-comment { color: #828b8f; }
+.cm-s-obsidian span.cm-operator { color: #8aa7dc; }
+.cm-s-obsidian span.cm-def { color: #8aa7dc; }
+
+/* Links */
+.markdown-rendered a {
+  color: var(--text-link);
+}
+
+/* Blockquotes */
+.markdown-rendered blockquote {
+  border-left-color: #d98fa8;
+}
+
+/* Active elements */
+.workspace-leaf.mod-active .workspace-leaf-header-title {
+  color: var(--interactive-accent);
+}
+
+.nav-file-title.is-active {
+  color: var(--interactive-accent);
+}
+
+/* Search results */
+.search-result-file-title {
+  color: var(--interactive-accent);
+}
